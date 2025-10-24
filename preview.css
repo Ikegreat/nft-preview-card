@@ -1,0 +1,104 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+body {
+    background-color:  hsl(217, 54%, 11%);
+    margin-top: 40px;
+  font-family: "Outfit";
+  font-optical-sizing: auto;
+  font-style: normal;
+ display: flex;
+ justify-content:center ;
+}
+main {
+    border: 1px solid  hsl(216, 50%, 16%) ;
+    height: 92vh;
+    width: 350px;
+    border-radius: 12px;
+    background-color:  hsl(216, 50%, 16%);   
+    box-shadow: 30px 30px 10px rgba(0, 0, 0, 0.3) ;
+
+}
+.main-container{
+    padding: 20px;
+}
+.image-card{
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+.image-card img {
+    height: 300px;
+   
+    border-radius: 10px;
+}
+h3 {
+    color: hsl(0, 0%, 100%);
+  
+    font-weight: 500;
+    font-size: 20px;
+    margin-bottom: 15px;
+    
+}
+p {
+    color:rgba(225, 225, 225, 0.5) ;
+    line-height: 23px;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+.icon-container {
+    display: flex;
+    justify-content: space-between;
+}
+.icon-text {
+
+
+}
+.icon-image {
+    height: 20px;
+}
+.span-1 {
+    color: hsl(178, 100%, 50%);
+    font-weight: 600;
+}
+.span-2 {
+margin-right:  22px;
+font-size: 18px;
+color:rgba(225, 225, 225, 0.5);
+}
+.icon-image-2 {
+    height: 20px;
+    margin-right: 8px;
+}
+.border-bottom {
+    border-bottom: 1px solid rgba(225, 225, 225, 0.5);
+    margin: 18px 0;
+}
+.avatar-icon {
+ display: flex;
+ align-items: center;   
+ gap:20px
+
+}
+.avatar {
+   width: 35px;
+   height: 35px;
+    border: 1px solid white;
+    border-radius: 50%;
+    color: white;   
+
+}
+.avatar-text {
+    color:white;
+ 
+ }
+    
+/* }
+@media (min-width :678px)
+{
+    .main-container {
+        background: linear-gradient(#da4453 ,#89216b);
+    }
+    
+} */
